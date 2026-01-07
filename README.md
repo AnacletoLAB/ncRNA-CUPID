@@ -25,3 +25,5 @@ Firstly, download the checkpoint of the foundational RNA Language model (GenerRN
 ├── tokenizer        # BPE tokenizer of the foundational RNA LM
 ├── example_notebook.py # Example usage of ncRNA cupid for training on your set of ncRNA interaction sequences
 ```
+# Dataset
+Dataset used for constructing CUPID: ```https://unimi2013-my.sharepoint.com/:u:/g/personal/marco_nicolini_unimi_it/IQADmEOosGc7TpxS5BH_nI5bAeO92MVs6xPdM_XYzfMBKaM?e=PYEgza```
